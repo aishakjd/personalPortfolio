@@ -1,0 +1,133 @@
+<!doctype html>
+    <html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Projects</title>
+
+        <!-- CSS, JS links-->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <!-- NAVIGATION BAR-->
+            <nav class="nav">
+                <div class="brand">
+                    <div class="dropdown">
+                    <button class="logo-btn" id="logoBtn">
+                        <div class="logo-mark">P</div>
+                        <div>
+                            <div class="site-title">Portfolio</div>
+                            <div class="selected-text">Selected: <span id="selectedPerson">Madiyar</span></div>
+                        </div>
+                    </button>
+                    
+                    <!-- MENU BAR -->
+                    <div class="menu" id="menu">
+                        <div class="item" data-person="Madiyar">Madiyar</div>
+                        <div class="item" data-person="Aisha">Aisha</div>
+                        <div class="item" data-person="Agadil">Agadil</div>
+                        <div class="item" data-person="Zharas">Zharas</div>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#">About</a>
+                    <a href="#">Skills</a>
+                    <a href="#">Projects</a>
+                    <a href="#">Contact</a>
+                </div>
+            </nav>
+
+            <!-- HEADER, AVATAR, GITHUB LINK AND TITLE ARE HERE-->
+            <header class="projects-hero">
+                <div class="left">
+                    <div class="featured-label">Featured Project</div>
+                    <h1>Projects</h1>
+                </div>
+
+                <div class="right">
+                    <div class="avatar-wrapper">
+                        <img id="personAvatar" src="avatars/madiyar.png" alt="Avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- PROJECTS SECTION-->
+            <main class="projects">
+
+                <!-- PROJECTS OF MADIYAR -->
+                <article class="project" data-persons="Madiyar">
+                    <div class="thumb">
+                        <img src="images/proj1.jpg">
+                    </div>
+                    <div class="meta">
+                        <div class="card">
+                            <div class="small">Featured Project</div>
+                            <div class="title">Spotify Visualizer</div>
+                            <p>Visualization of Spotify listening data, recent tracks, audio properties, and playlist builder.</p>
+                            <div class="owner">Owner: Madiyar</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECTS OF AISHA -->
+                <article class="project reverse" data-persons="Aisha">
+                    <div class="thumb">
+                        <img src="images/proj2.jpg">
+                    </div>
+                    <div class="meta">
+                        <div class="card">
+                            <div class="small">Featured Project</div>
+                            <div class="title">E-Commerce Wireframe</div>
+                            <p>A clean, conversion-optimized e-commerce UI wireframe with hero, product sections, and CTAs.</p>
+                            <div class="owner">Owner: Aisha</div>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- PROJECTS OF AGADIL -->
+                <article class="project" data-persons="Agadil">
+                    <div class="thumb">
+                        <img src="images/proj3.jpg">
+                    </div>
+                    <div class="meta">
+                        <div class="card">
+                            <div class="small">Featured Project</div>
+                            <div class="title">Portfolio Boilerplate</div>
+                            <p>A customizable portfolio layout optimized for clean presentation and easy expansion.</p>
+                            <div class="owner">Owner: Agadil</div>
+                        </div>
+                    </div>
+                </article>
+                
+
+                <!-- PROJECTS OF ZHARAS -->
+                <article class="project reverse" data-persons="Zharas">
+                    <div class="thumb">
+                        <img src="images/proj4.jpg">
+                    </div>
+                    <div class="meta">
+                        <div class="card">
+                            <div class="small">Featured Project</div>
+                            <div class="title">UX Case Study</div>
+                            <p>User-focused research, wireframes, and interactive prototype documenting key UX decisions.</p>
+                            <div class="owner">Owner: Zharas</div>
+                        </div>
+                    </div>
+                </article>
+
+
+            </main>
+        </div>
+
+
+    </body>
+    <script src="script.js"></script>
+</html>
